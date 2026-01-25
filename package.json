@@ -1,0 +1,27 @@
+{
+	"name": "clone-tabnews",
+	"version": "1.0.0",
+	"description": "Sentir-se competente em programação começa aqui.",
+	"homepage": "https://github.com/paulopeloi/clone-tabnews#readme",
+	"bugs": {
+		"url": "https://github.com/paulopeloi/clone-tabnews/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/paulopeloi/clone-tabnews.git"
+	},
+	"license": "MIT",
+	"author": "",
+	"type": "module",
+	"main": "index.js",
+	"scripts": {
+		"dev": "next dev",
+		"build": "next build",
+		"start": "next start"
+	},
+	"dependencies": {
+		"next": "^13.5.11",
+		"react": "^18.3.1",
+		"react-dom": "^18.3.1"
+	}
+}
